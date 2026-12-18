@@ -1,0 +1,56 @@
+name: Problème ou essai sur la console / Bug or console report
+description: Ce qui ne va pas, ou ce qui marche. / What goes wrong, or what works.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Ne joignez ni fichier du jeu, ni sauvegarde, ni clé, ni capture du jeu, ni journal entier.**
+        **Do not attach game files, saves, keys, game pictures or a whole log.**
+  - type: input
+    id: version
+    attributes:
+      label: Version du companion / Companion version
+      placeholder: "0.8.0"
+    validations:
+      required: true
+  - type: input
+    id: eden
+    attributes:
+      label: Version d'Eden Duo / Eden Duo version
+      placeholder: "1.4.1"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Version du jeu / Game version
+      placeholder: "1.0.4"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Console / Device
+      placeholder: "AYN Thor"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Ce que vous avez vu, et ce que vous attendiez / What you saw, and what you expected
+      description: La page du companion, l'écran du jeu à ce moment, ce que vous avez touché. / The companion's page, the game's screen at that time, what you tapped.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Lignes utiles du journal / Useful log lines
+      description: Seulement celles qui contiennent TLC ou DSMod, relues. / Only those with TLC or DSMod, after reading them.
+      render: text
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Vérification / Check
+      options:
+        - label: Rien de ce que je joins ne vient des fichiers du jeu ni ne contient de donnée personnelle. / Nothing here comes from the game's files or holds personal data.
+          required: true

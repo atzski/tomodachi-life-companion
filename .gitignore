@@ -1,0 +1,43 @@
+# Contenu du jeu et données personnelles : jamais dans le dépôt ni dans un paquet
+/Game/
+/local/
+*.nsp
+*.nsz
+*.xci
+*.xcz
+*.nca
+*.nro
+*.nso
+*.keys
+*.sav
+*.dmp
+*.dump
+romfs/
+exefs/
+dump/
+dumps/
+extracted/
+*.zs
+*.sarc
+*.pack
+*.blarc
+*.bntx
+*.bfres
+*.bffnt
+*.bfotf
+*.bfttf
+*.bwav
+*.wav
+*.bars
+*.byml
+*.msbt
+
+# Produits de compilation
+/build/
+/dist/
+*.so
+*.o
+__pycache__/
+
+# Originaux du logo : la page se sert de images/logo.webp
+/logo/

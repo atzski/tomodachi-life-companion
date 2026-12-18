@@ -1,0 +1,74 @@
+{
+  "en": {
+    "tab.island": "ISLAND",
+    "tab.residents": "RESIDENTS",
+    "tab.relations": "RELATIONS",
+    "tab.items": "ITEMS",
+    "save.wait": "READING SAVE DATA...",
+    "save.bad": "SAVE DATA UNREADABLE",
+    "files.wait": "OPENING GAME FILES...",
+    "files.bad": "GAME FILES UNREADABLE",
+    "map.bad": "MAP UNAVAILABLE",
+    "module.bad": "MODULE NOT LOADED"
+  },
+  "fr": {
+    "tab.island": "ÎLE",
+    "tab.residents": "HABITANTS",
+    "tab.relations": "RELATIONS",
+    "tab.items": "OBJETS",
+    "save.wait": "LECTURE DE LA SAUVEGARDE...",
+    "save.bad": "SAUVEGARDE ILLISIBLE",
+    "files.wait": "OUVERTURE DES FICHIERS DU JEU...",
+    "files.bad": "FICHIERS DU JEU ILLISIBLES",
+    "map.bad": "CARTE INDISPONIBLE",
+    "module.bad": "MODULE NON CHARGÉ"
+  },
+  "es": {
+    "tab.island": "ISLA",
+    "tab.residents": "RESIDENTES",
+    "tab.relations": "RELACIONES",
+    "tab.items": "OBJETOS",
+    "save.wait": "LEYENDO DATOS GUARDADOS...",
+    "save.bad": "DATOS GUARDADOS ILEGIBLES",
+    "files.wait": "ABRIENDO ARCHIVOS DEL JUEGO...",
+    "files.bad": "ARCHIVOS DEL JUEGO ILEGIBLES",
+    "map.bad": "MAPA NO DISPONIBLE",
+    "module.bad": "MÓDULO NO CARGADO"
+  },
+  "de": {
+    "tab.island": "INSEL",
+    "tab.residents": "BEWOHNER",
+    "tab.relations": "BEZIEHUNGEN",
+    "tab.items": "OBJEKTE",
+    "save.wait": "SPEICHERDATEN WERDEN GELESEN...",
+    "save.bad": "SPEICHERDATEN UNLESBAR",
+    "files.wait": "SPIELDATEIEN WERDEN GEÖFFNET...",
+    "files.bad": "SPIELDATEIEN UNLESBAR",
+    "map.bad": "KARTE NICHT VERFÜGBAR",
+    "module.bad": "MODUL NICHT GELADEN"
+  },
+  "it": {
+    "tab.island": "ISOLA",
+    "tab.residents": "ABITANTI",
+    "tab.relations": "RELAZIONI",
+    "tab.items": "OGGETTI",
+    "save.wait": "LETTURA DEI DATI SALVATI...",
+    "save.bad": "DATI SALVATI ILLEGGIBILI",
+    "files.wait": "APERTURA DEI FILE DI GIOCO...",
+    "files.bad": "FILE DI GIOCO ILLEGGIBILI",
+    "map.bad": "MAPPA NON DISPONIBILE",
+    "module.bad": "MODULO NON CARICATO"
+  },
+  "nl": {
+    "tab.island": "EILAND",
+    "tab.residents": "BEWONERS",
+    "tab.relations": "RELATIES",
+    "tab.items": "VOORWERPEN",
+    "save.wait": "OPSLAGDATA WORDT GELEZEN...",
+    "save.bad": "OPSLAGDATA ONLEESBAAR",
+    "files.wait": "SPELBESTANDEN OPENEN...",
+    "files.bad": "SPELBESTANDEN ONLEESBAAR",
+    "map.bad": "KAART NIET BESCHIKBAAR",
+    "module.bad": "MODULE NIET GELADEN"
+  }
+}
